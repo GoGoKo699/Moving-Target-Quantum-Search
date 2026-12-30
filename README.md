@@ -16,6 +16,12 @@ Run `python3 verification/check.py` with Python 3.10 or later. The scaled amplit
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## A filter beats independent Grover restarts
+
+When the mark moves but typically survives many bank trials, a weak test of the uniform direction gives coefficient at least 1.47530, above the fixed-restart value 1.44922. The optimal coefficient is open.
+
+[Derivation](science/filtered-search.md) · [Coarse-Dephasing-Quantum-Search](https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

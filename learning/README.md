@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Identify the failed estimate at a mean lifetime comparable to √N.
 
+**Application.** Average the number of full null trials over the geometric age. Bound the contribution lost by ignoring the interrupted trial. [Check the argument](../science/filtered-search.md).
+
 [Return to the result](../README.md)
+
+## A filter beats independent Grover restarts
+
+Read Andrew Childs, [*Lecture Notes on Quantum Algorithms*](https://www.cs.umd.edu/~amchilds/qa/qa.pdf), 17 April 2025, §§19.1 and 21.1–21.2. Average the number of full null trials over the geometric age. Bound the contribution lost by ignoring the interrupted trial. Then follow the [joint argument](../science/filtered-search.md).
