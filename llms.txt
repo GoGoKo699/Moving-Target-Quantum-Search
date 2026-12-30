@@ -1,0 +1,10 @@
+# Searching for a mark that keeps moving
+
+> For a uniformly refreshed mark with 1/√N ≪ p ≪ 1, blind Grover restarts attain the optimal single-stop probability (8+o(1))/(Np²) even against a searcher told when the mark changed.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — Why can a restart ignore most redraws?
+- [Learning route](learning/README.md) — Which search history matters at readout?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
