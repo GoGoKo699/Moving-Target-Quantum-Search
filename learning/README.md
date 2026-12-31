@@ -85,3 +85,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 ## A filter beats independent Grover restarts
 
 Read Andrew Childs, [*Lecture Notes on Quantum Algorithms*](https://www.cs.umd.edu/~amchilds/qa/qa.pdf), 17 April 2025, §§19.1 and 21.1–21.2. Average the number of full null trials over the geometric age. Bound the contribution lost by ignoring the interrupted trial. Then follow the [joint argument](../science/filtered-search.md).
+
+## Search under arbitrary redraw clocks
+
+Sample a random tick from holding intervals of lengths one and seven. How do the two probabilities change when sampling a renewal instead? Use this to choose a trial schedule.
+
+[Starting result](../science/result.md) · [Solution](../science/renewal-clocks.md) · [Finite example](../verification/check_renewal_clocks.py)

@@ -91,3 +91,7 @@ For the classical lower bound, retain the most recent successful probe as the gu
 The [finite check](../verification/check.py) evolves symmetric populations directly and tests the exact geometric averaging factor. A short block at small N need not attain the asymptotic formula.
 
 [Overview](../README.md) · [Learning route](../learning/README.md) · [Check the examples](../verification/check.py)
+
+## Search under arbitrary redraw clocks
+
+One blind restart schedule is within a constant factor of the optimal schedule-informed search for every stationary exogenous redraw clock. Power-law holding times produce distinct classical and quantum transitions. See the [derivation and assumptions](renewal-clocks.md).

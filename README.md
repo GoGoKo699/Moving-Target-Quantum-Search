@@ -22,6 +22,12 @@ When the mark moves but typically survives many bank trials, a weak test of the 
 
 [Derivation](science/filtered-search.md) · [Coarse-Dephasing-Quantum-Search](https://github.com/GoGoKo699/Coarse-Dephasing-Quantum-Search)
 
+## Search under arbitrary redraw clocks
+
+One blind restart schedule is within a constant factor of the optimal schedule-informed search for every stationary exogenous redraw clock. Power-law holding times produce distinct classical and quantum transitions.
+
+[Proof and scope](science/renewal-clocks.md) · [Reproduce the calculation](verification/README.md#renewal-clocks)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
