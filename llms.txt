@@ -8,3 +8,8 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+## Search under arbitrary redraw clocks
+
+- [Argument and assumptions](science/renewal-clocks.md) — One blind restart schedule is within a constant factor of the optimal schedule-informed search for every stationary exogenous redraw clock. Power-law holding times produce distinct classical and quantum transitions.
+- [Finite example](verification/check_renewal_clocks.py) — Finite histories exclude stale collisions for the current label. The probabilistic charge for that event remains necessary. The renewal tail assumption enters only the heavy-tail evaluation.
